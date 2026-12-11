@@ -47,7 +47,7 @@
         {% endif %}
 
     {% if post.collection == 'publications' and post.tldr and post.tldr != empty %}
-      <p class="archive__item-excerpt"><strong>TL;DR</strong> {{ post.tldr | escape }}</p>
+      <p><strong>TLDR:</strong> {{ post.tldr | escape }}</p>
     {% endif %}
 
     {% if post.excerpt and site.read_more != 'enabled' %}
